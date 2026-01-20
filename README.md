@@ -1,2 +1,2 @@
-# AI
-AI agent for social
+# Sensen
+Sensen platform
